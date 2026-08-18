@@ -1,0 +1,12 @@
+{
+  "_captured_at": "2026-08-18T03:35:00Z",
+  "_captured_run_id": "r_f847664a826d4a7ba3ee00c7700711d1",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Read 19 rows from sashelp.class.",
+    "NOTE: Wrote class (19 rows, 5 columns)."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
