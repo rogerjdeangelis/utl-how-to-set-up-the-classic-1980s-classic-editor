@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_freq_sex_age",
+  "source_file": "README.md",
+  "source_blob_sha": "af1115e1941f70c80ce6bafa9dd560783a118cd9",
+  "source_commit": "a3174c1ca91b61b1574dd4aa96a40beee0934dc4",
+  "notes": "README's illustration has the reader run the data class step then type the custom command 'frq sex*age' (from the author's separate utl_perpac.sas toolkit, not distributed in this repo) and shows the resulting Sex-by-Age frequency table. This bundle keeps the same data step and swaps the undistributed custom command for standard PROC FREQ TABLES sex*age, the closest self-contained equivalent, against the same variable pairing named in the README."
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_read_class",
+  "source_file": "utl-how-to-set-up-the-classic-1980s-classic-editor.sas",
+  "source_blob_sha": "af1115e1941f70c80ce6bafa9dd560783a118cd9",
+  "source_commit": "a3174c1ca91b61b1574dd4aa96a40beee0934dc4",
+  "notes": "README/sas file illustrate a reader typing this exact 'data class; set sashelp.class; run;' fragment into the classic Program Editor's numbered command area to confirm their setup works; extracted verbatim as it needs no substitution (sashelp.class is a built-in sample table)."
+}
